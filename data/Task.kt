@@ -1,0 +1,11 @@
+package com.example.taskflow.data
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "task_table")
+data class Task(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val title: String,
+    val priority: String,
+    val completed: Boolean = false
+)
